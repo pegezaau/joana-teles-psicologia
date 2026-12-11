@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Joana Teles | Psicologia Infantil e Juvenil em Aveiro</title>
+<meta name="description" content="Psicologia para crianças e adolescentes em Aveiro. Dificuldades de aprendizagem, dislexia, avaliação psicológica e orientação escolar e profissional.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF5EC;--sage:#8FA998;--deep:#47604F;--ink:#2E3B33;--terra:#B87A4E;--card:#FFFFFF;--line:#E4DAC8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(250,245,236,.96);border-bottom:1px solid var(--line);z-index:50}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.mono{width:44px;height:44px;border-radius:12px;background:var(--deep);color:var(--cream);display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-size:18px;flex:none}
+.brand b{font-family:Fraunces,Georgia,serif;font-size:19px;display:block;line-height:1.15}
+.brand span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);font-weight:700}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#fff!important;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:999px;font-size:15px;border:0;cursor:pointer}
+.btn svg{width:19px;height:19px;fill:#fff;flex:none}
+.btn.small{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer}
+.hero{padding:72px 0 64px;background:linear-gradient(160deg,#F3EDE0 0%,var(--cream) 55%,#E9EFE7 100%)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);font-weight:800;margin-bottom:18px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,5.4vw,56px);line-height:1.12;max-width:15em}
+h1 em{font-style:italic;color:var(--deep)}
+.sub{font-weight:800;font-size:19px;margin:22px 0 10px}
+.lead{max-width:38em;color:#4A584E;font-size:17px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:start}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;box-shadow:0 18px 40px rgba(71,96,79,.10)}
+.quote p{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.35;font-style:italic;color:var(--deep)}
+.quote small{display:block;margin-top:18px;font-family:Manrope,sans-serif;font-style:normal;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);font-weight:800}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.micro{font-size:14px;color:#6B7A6E}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{border:1px solid var(--sage);color:var(--deep);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:700;background:rgba(255,255,255,.6)}
+section{padding:72px 0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(28px,4vw,40px);line-height:1.18;max-width:18em}
+h2 em{font-style:italic;color:var(--deep)}
+.sec-sub{max-width:40em;color:#4A584E;margin-top:14px;font-size:17px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-family:Fraunces,Georgia,serif;font-size:21px;margin-bottom:10px;color:var(--deep)}
+.card p{color:#4A584E;font-size:15.5px}
+.areas{background:#EFF3EC}
+.area-list{margin-top:40px;border-top:1px solid #D5DFD2}
+.area{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:22px;padding:26px 0;border-bottom:1px solid #D5DFD2;align-items:start}
+.area .num{font-family:Fraunces,Georgia,serif;font-size:26px;color:var(--terra)}
+.area h3{font-family:Fraunces,Georgia,serif;font-size:23px;color:var(--deep)}
+.area p{color:#4A584E}
+.sobre-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:start}
+.arch{border-radius:200px 200px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 20px 44px rgba(71,96,79,.16)}
+.arch img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.sobre-txt p{margin-top:16px;color:#4A584E;font-size:17px;max-width:38em}
+.facts{margin-top:26px;display:grid;gap:10px}
+.facts li{list-style:none;padding-left:26px;position:relative;font-weight:600}
+.facts li:before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border-radius:50%;background:var(--sage)}
+.diff{background:var(--deep);color:#F2EFE4}
+.diff h2 em{color:#C9D8C6}
+.diff .sec-sub{color:#D8E2D5}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.dcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:26px}
+.dcard h3{font-family:Fraunces,Georgia,serif;font-size:20px;margin-bottom:10px}
+.dcard p{color:#D8E2D5;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.step .n{width:42px;height:42px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.step h3{font-family:Fraunces,Georgia,serif;font-size:21px;color:var(--deep);margin-bottom:8px}
+.step p{color:#4A584E;font-size:15.5px}
+.faq{max-width:820px;margin-top:36px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:800;font-size:16.5px;padding:19px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq-a{display:none;padding:0 22px 20px;color:#4A584E}
+.faq-item.open .faq-a{display:block}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.info{margin-top:26px;display:grid;gap:16px}
+.info div b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:3px}
+.info a{color:var(--deep);font-weight:700;text-decoration:none}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+form label{display:block;font-weight:700;font-size:14px;margin:16px 0 7px}
+form label:first-child{margin-top:0}
+form input,form select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--cream)}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.final{background:linear-gradient(150deg,#E9EFE7,var(--cream));text-align:center}
+.final h2{margin:0 auto}
+.final p{max-width:36em;margin:16px auto 28px;color:#4A584E;font-size:17px}
+footer{border-top:1px solid var(--line);padding:34px 0 96px;color:#6B7A6E;font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.float-wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.22);z-index:60}
+.float-wa svg{width:29px;height:29px;fill:#fff}
+@media(max-width:900px){
+.hero-grid,.sobre-grid,.contact-grid{grid-template-columns:1fr}
+.cards3,.steps{grid-template-columns:1fr}
+.cards4{grid-template-columns:1fr 1fr}
+.area{grid-template-columns:48px 1fr}
+.area p{grid-column:2}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;padding:18px 24px;border-bottom:1px solid var(--line)}
+nav.open{display:flex}
+.menu-btn{display:block}
+.hd .btn{display:none}
+.brand b{font-size:16px;white-space:normal}
+section{padding:54px 0}
+.hero{padding:48px 0}
+}
+@media(max-width:560px){.cards4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap hd">
+<a class="brand" href="#inicio"><span class="mono">JT</span><span><b>Dra. Joana Teles</b><span>Psicologia · Aveiro</span></span></a>
+<nav id="menu">
+<a href="#areas">Áreas de atuação</a>
+<a href="#sobre">Sobre</a>
+<a href="#como-funciona">Como funciona</a>
+<a href="#contactos">Contactos</a>
+</nav>
+<a class="btn small" href="https://wa.me/351919590894?text=Ol%C3%A1%2C%20Dra.%20Joana%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.7 2 6.7L4 29l7.5-2c1.4.7 2.9 1 4.5 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 17.1c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.2-4.3-1-3.6-1.5-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1.2-1.5c.3-.3.5-.3.9-.2l2.6 1.2c.4.2.7.3.8.5 0 .1 0 .8-.3 1.2z"/></svg>Marcar consulta</a>
+<button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+</div>
+</header>
+
+<main id="inicio">
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Psicologia · Crianças e adolescentes · Aveiro</p>
+<h1>Quando aprender se torna difícil, <em>ajudar cedo</em> faz a diferença.</h1>
+<p class="sub">Acompanhamento psicológico para crianças e adolescentes, com os pais por perto.</p>
+<p class="lead">Dificuldades de aprendizagem, leitura e escrita, avaliação psicológica e orientação escolar e profissional. Um olhar atento ao percurso de cada criança e de cada jovem, em Aveiro.</p>
+<div class="cta-row">
+<a class="btn" href="https://wa.me/351919590894?text=Ol%C3%A1%2C%20Dra.%20Joana%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.7 2 6.7L4 29l7.5-2c1.4.7 2.9 1 4.5 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 17.1c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.2-4.3-1-3.6-1.5-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1.2-1.5c.3-.3.5-.3.9-.2l2.6 1.2c.4.2.7.3.8.5 0 .1 0 .8-.3 1.2z"/></svg>Falar no WhatsApp</a>
+<span class="micro">Resposta direta, sem compromisso.</span>
+</div>
+<div class="pills">
+<span class="pill">Crianças e adolescentes</span>
+<span class="pill">Avaliação psicológica</span>
+<span class="pill">Orientação escolar e profissional</span>
+<span class="pill">Aveiro</span>
+</div>
+</div>
+<aside class="quote">
+<p>“O diagnóstico pode ter de esperar, mas a ajuda não.”</p>
+<small>Dra. Joana Teles</small>
+</aside>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<p class="eyebrow">Reconhece alguma destas situações?</p>
+<h2>Sinais que merecem <em>atenção</em>, sem esperar pelo fim do ano letivo.</h2>
+<div class="cards3">
+<div class="card"><h3>Dificuldades em aprender a ler</h3><p>O seu filho está no início do 2.º ano e com muitas dificuldades em aprender a ler. Será dislexia? Avaliar cedo permite perceber as dificuldades e planear uma intervenção adequada às necessidades.</p></div>
+<div class="card"><h3>Medo de escolher o caminho errado</h3><p>“Se fizer agora uma escolha errada, vou estragar a minha vida toda.” A orientação escolar e profissional ajuda a decidir com clareza, sem deixar que um teste decida o futuro por alguém.</p></div>
+<div class="card"><h3>Dificuldade em falar com os filhos</h3><p>Muitos pais partilham como é difícil falar com os filhos sobre medos, preocupações e dificuldades. O brincar é a forma como a criança comunica, e pode abrir essa porta.</p></div>
+</div>
+</div>
+</section>
+
+<section class="areas" id="areas">
+<div class="wrap">
+<p class="eyebrow">Áreas de atuação</p>
+<h2>Um acompanhamento pensado para <em>cada fase</em> do percurso escolar.</h2>
+<div class="area-list">
+<div class="area"><span class="num">01</span><h3>Dificuldades de aprendizagem e dislexia</h3><p>Leitura e escrita com dificuldades persistentes pedem um olhar especializado. Intervir cedo dá ferramentas à criança para lidar com as suas dificuldades e ganhar autoconfiança e motivação para a aprendizagem.</p></div>
+<div class="area"><span class="num">02</span><h3>Avaliação psicológica e psicopedagógica</h3><p>Avaliar cedo permite perceber quais são as dificuldades e planear uma intervenção adequada às necessidades de cada criança, em articulação com a família e com a escola.</p></div>
+<div class="area"><span class="num">03</span><h3>Orientação escolar e profissional</h3><p>Um processo para promover a maturidade vocacional e capacitar para decisões mais conscientes sobre o percurso educativo ou a carreira, muito procurado em momentos de transição, como o 9.º e o 12.º anos.</p></div>
+<div class="area"><span class="num">04</span><h3>Autoconhecimento e escolhas vocacionais</h3><p>Personalidade, capacidades, valores e interesses, cruzados com informação sobre o mercado de trabalho e as ofertas formativas, para uma escolha mais ponderada e consciente.</p></div>
+<div class="area"><span class="num">05</span><h3>Brincar e comunicação em família</h3><p>Brincar não é apenas um passatempo. É também através do brincar que a criança expressa dificuldades e sentimentos, e que os pais encontram novas formas de escutar e dialogar.</p></div>
+</div>
+</div>
+</section>
+
+<section id="sobre">
+<div class="wrap sobre-grid">
+<div class="arch"><img src="foto-joana-teles.svg" alt="Dra. Joana Teles, psicóloga em Aveiro" width="720" height="960"></div>
+<div class="sobre-txt">
+<p class="eyebrow">Sobre</p>
+<h2>Olá, sou a <em>Joana Teles</em>.</h2>
+<p>Sou psicóloga e trabalho com crianças e adolescentes em Aveiro, nas áreas das dificuldades de aprendizagem, da avaliação psicológica e da orientação escolar e profissional.</p>
+<p>A minha experiência nesta área tem-me mostrado que, na maioria das vezes, os alunos e as famílias esperam pelo final do ano letivo para dar início ao processo de orientação. Iniciá-lo com antecedência garante espaço para acolher, assimilar e refletir.</p>
+<p>Acredito que o papel dos pais é de extrema importância na construção do percurso escolar e profissional dos filhos: promover a autonomia, apoiar, escutar e dialogar.</p>
+<ul class="facts">
+<li>Psicologia para crianças e adolescentes</li>
+<li>Avaliação psicológica e psicopedagógica</li>
+<li>Orientação escolar e profissional</li>
+<li>Consultório em Aveiro, também ao sábado de manhã</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="diff">
+<div class="wrap">
+<p class="eyebrow">Porquê este acompanhamento</p>
+<h2>Clareza para a criança, <em>tranquilidade</em> para a família.</h2>
+<p class="sec-sub">Sem sentenças para a vida toda e sem ficar de braços cruzados à espera do diagnóstico.</p>
+<div class="cards4">
+<div class="dcard"><h3>Intervenção precoce</h3><p>Não fique à espera do diagnóstico para agir. Se nota dificuldades na aprendizagem da leitura e da escrita, procure ajuda o mais cedo possível.</p></div>
+<div class="dcard"><h3>Pais envolvidos</h3><p>Os pais conhecem os filhos como ninguém e podem zelar pelo seu sucesso, com um ambiente seguro para discussão e partilha de sonhos.</p></div>
+<div class="dcard"><h3>Decisões conscientes</h3><p>A orientação não serve para dar uma sentença, mas para dotar a pessoa de ferramentas que a ajudem a tomar uma decisão mais ponderada.</p></div>
+<div class="dcard"><h3>Horário ao sábado</h3><p>Atendimento de terça a sexta à tarde e ao sábado de manhã, pensado para conciliar com a escola e com a vida das famílias.</p></div>
+</div>
+</div>
+</section>
+
+<section id="como-funciona">
+<div class="wrap">
+<p class="eyebrow">Como funciona</p>
+<h2>Três passos simples para <em>começar</em>.</h2>
+<div class="steps">
+<div class="step"><span class="n">1</span><h3>Primeiro contacto</h3><p>Envie uma mensagem no WhatsApp a contar, em poucas palavras, o que o preocupa. Sem compromisso.</p></div>
+<div class="step"><span class="n">2</span><h3>Marcação</h3><p>Combinamos o dia e a hora mais convenientes, dentro do horário de atendimento em Aveiro.</p></div>
+<div class="step"><span class="n">3</span><h3>Acompanhamento</h3><p>Definimos juntos o caminho: avaliação, intervenção ou orientação, com os pais sempre envolvidos no processo.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="eyebrow">Perguntas frequentes</p>
+<h2>Dúvidas que os pais <em>colocam</em> com frequência.</h2>
+<div class="faq">
+<div class="faq-item"><button class="faq-q">O meu filho está no início do 2.º ano e com dificuldades em ler. Já é possível avaliar?<span>+</span></button><div class="faq-a">Sim. O diagnóstico formal só se consolida a partir do final do 2.º ano, mas esperar pelo diagnóstico não significa ficar de braços cruzados. Avaliar cedo permite perceber as dificuldades e começar a intervenção adequada.</div></div>
+<div class="faq-item"><button class="faq-q">Quando deve começar a orientação escolar e profissional?<span>+</span></button><div class="faq-a">O mais cedo possível. É um processo que exige tempo e maturação para uma tomada de decisão ponderada e consciente. Começar com antecedência permite acolher, assimilar e refletir, longe da pressão do final do ano letivo.</div></div>
+<div class="faq-item"><button class="faq-q">A orientação diz qual é o curso certo?<span>+</span></button><div class="faq-a">Não é uma bola de cristal. A orientação ajuda a conhecer melhor a pessoa e a aceder a informação que permita uma tomada de decisão mais consciente e ajustada ao seu perfil.</div></div>
+<div class="faq-item"><button class="faq-q">Os pais participam no processo?<span>+</span></button><div class="faq-a">Sim. O papel dos pais é muito importante: promover a autonomia, apoiar, escutar e dialogar, valorizando a individualidade de cada filho.</div></div>
+<div class="faq-item"><button class="faq-q">Como faço a marcação?<span>+</span></button><div class="faq-a">Basta enviar uma mensagem no WhatsApp ou preencher o formulário abaixo. O atendimento é de terça a sexta, das 14h às 20h, e ao sábado, das 9h às 13h, em Aveiro.</div></div>
+</div>
+</div>
+</section>
+
+<section class="areas" id="contactos">
+<div class="wrap contact-grid">
+<div>
+<p class="eyebrow">Contactos</p>
+<h2>Vamos <em>conversar</em>?</h2>
+<p class="sec-sub">Conte-me o que o preocupa e combinamos o próximo passo, sem compromisso.</p>
+<div class="info">
+<div><b>WhatsApp</b><a href="https://wa.me/351919590894?text=Ol%C3%A1%2C%20Dra.%20Joana%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">+351 919 590 894</a></div>
+<div><b>Morada</b>R. Cerâmica do Vouga 15, 3.º Q, Aveiro</div>
+<div><b>Horário</b>Terça a sexta, 14h às 20h · Sábado, 9h às 13h</div>
+<div><b>Instagram</b><a href="https://www.instagram.com/psi.joanateles" target="_blank" rel="noopener">@psi.joanateles</a></div>
+</div>
+</div>
+<form id="waForm">
+<label for="nome">O seu nome</label>
+<input id="nome" type="text" placeholder="Ex.: Maria Silva" required>
+<label for="assunto">Assunto</label>
+<select id="assunto">
+<option>Dificuldades de aprendizagem</option>
+<option>Dislexia</option>
+<option>Avaliação psicológica</option>
+<option>Orientação escolar e profissional</option>
+<option>Outro assunto</option>
+</select>
+<button class="btn" type="submit"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.7 2 6.7L4 29l7.5-2c1.4.7 2.9 1 4.5 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 17.1c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.2-4.3-1-3.6-1.5-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1.2-1.5c.3-.3.5-.3.9-.2l2.6 1.2c.4.2.7.3.8.5 0 .1 0 .8-.3 1.2z"/></svg>Enviar no WhatsApp</button>
+</form>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+<h2>Não fique à espera do diagnóstico <em>para agir</em>.</h2>
+<p>Se nota que o seu filho está com dificuldades na aprendizagem da leitura e da escrita, procure ajuda o mais cedo possível.</p>
+<a class="btn" href="https://wa.me/351919590894?text=Ol%C3%A1%2C%20Dra.%20Joana%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.7 2 6.7L4 29l7.5-2c1.4.7 2.9 1 4.5 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 17.1c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.2-4.3-1-3.6-1.5-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1.2-1.5c.3-.3.5-.3.9-.2l2.6 1.2c.4.2.7.3.8.5 0 .1 0 .8-.3 1.2z"/></svg>Falar com a Dra. Joana</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot">
+<span>Dra. Joana Teles · Psicologia Infantil e Juvenil · Aveiro</span>
+<span>R. Cerâmica do Vouga 15, 3.º Q, Aveiro · +351 919 590 894</span>
+<span>Desenvolvido especialmente para Dra. Joana Teles. · Lume Sites</span>
+</div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/351919590894?text=Ol%C3%A1%2C%20Dra.%20Joana%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.7 2 6.7L4 29l7.5-2c1.4.7 2.9 1 4.5 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 17.1c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.2-4.3-1-3.6-1.5-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1.2-1.5c.3-.3.5-.3.9-.2l2.6 1.2c.4.2.7.3.8.5 0 .1 0 .8-.3 1.2z"/></svg></a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+menuBtn.addEventListener('click',function(){menu.classList.toggle('open');});
+menu.addEventListener('click',function(){menu.classList.remove('open');});
+document.querySelectorAll('.faq-q').forEach(function(btn){
+btn.addEventListener('click',function(){
+var item=btn.parentElement,wasOpen=item.classList.contains('open');
+document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');i.querySelector('.faq-q span').textContent='+';});
+if(!wasOpen){item.classList.add('open');btn.querySelector('span').textContent='-';}
+});
+});
+document.getElementById('waForm').addEventListener('submit',function(e){
+e.preventDefault();
+var nome=document.getElementById('nome').value.trim();
+var assunto=document.getElementById('assunto').value;
+var msg='Olá, Dra. Joana, tudo bem? O meu nome é '+nome+'. Assunto: '+assunto+'. Gostaria de marcar uma consulta.';
+window.open('https://wa.me/351919590894?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
